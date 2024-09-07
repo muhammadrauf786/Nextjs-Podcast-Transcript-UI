@@ -1,0 +1,18 @@
+[
+  { "id": "1", "start": 0, "end": 4, "text": "Welcome to the Future Tech Podcast." },
+  { "id": "2", "start": 4, "end": 8, "text": "Today, we're diving deep into artificial intelligence." },
+  { "id": "3", "start": 8, "end": 14, "text": "Specifically, how large language models are changing the way we interact with data." },
+  { "id": "4", "start": 14, "end": 18, "text": "I'm joined by Dr. Smith, a leading researcher in the field." },
+  { "id": "5", "start": 18, "end": 21, "text": "Thanks for having me on the show. It's a pleasure to be here." },
+  { "id": "6", "start": 21, "end": 27, "text": "Let's start with the basics. What exactly is a neural network?" },
+  { "id": "7", "start": 27, "end": 34, "text": "A neural network is a series of algorithms that endeavors to recognize underlying relationships in a set of data." },
+  { "id": "8", "start": 34, "end": 39, "text": "It mimics the way the human brain operates, passing signals between nodes." },
+  { "id": "9", "start": 39, "end": 44, "text": "That's fascinating. So how does this apply to something like natural language processing?" },
+  { "id": "10", "start": 44, "end": 52, "text": "Well, in NLP, we use these networks to predict the next word in a sequence based on the context of the previous words." },
+  { "id": "11", "start": 52, "end": 57, "text": "It's essentially a very advanced form of pattern recognition." },
+  { "id": "12", "start": 57, "end": 62, "text": "And the scale at which this happens now is just mind-blowing." },
+  { "id": "13", "start": 62, "end": 67, "text": "Exactly. We are talking about billions, sometimes trillions, of parameters." },
+  { "id": "14", "start": 67, "end": 74, "text": "This allows the models to generate text that is virtually indistinguishable from human writing." },
+  { "id": "15", "start": 74, "end": 80, "text": "Of course, this also brings up significant ethical considerations regarding misinformation." },
+  { "id": "16", "start": 80, "end": 86, "text": "Absolutely. Bias in training data and hallucinated facts are major challenges we must address." }
+]
